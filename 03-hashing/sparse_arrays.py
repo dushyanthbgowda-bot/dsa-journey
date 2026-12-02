@@ -1,3 +1,6 @@
+# HackerRank: Sparse Arrays
+# Counts how many times each query string appears in stringList.
+
 def matchingStrings(stringList, queries):
     a = dict.fromkeys(queries, 0)
 
